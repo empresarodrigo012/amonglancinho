@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Partida – LANCHINHO{% endblock %}
+{% block content %}
+<main class="game-shell">
+  <header class="game-top">
+    <a class="logo small" href="/">LANCHINHO</a>
+    <div class="game-meta"><span id="role-pill" class="role-pill">Conectando...</span><span id="online-count">0 tripulantes</span></div>
+  </header>
+  <section class="game-layout">
+    <div class="map-wrap">
+      <div class="map-heading"><div><p class="eyebrow">MAPA 01 · SETOR 07</p><h1>Estação Nebulosa</h1></div><span class="map-live">● AO VIVO</span></div>
+      <div id="space-map" class="space-map" aria-label="Mapa da Estação Nebulosa">
+        <div class="room room-cafeteria"><b>REFEITÓRIO</b><span>Mesa central</span></div>
+        <div class="room room-engine"><b>ENGENHARIA</b><span>Bombas e tubulações</span></div>
+        <div class="room room-reactor"><b>REATORES</b><span>Núcleo de energia</span></div>
+        <div class="room room-lab"><b>LABORATÓRIO</b><span>Pesquisa biológica</span></div>
+        <div class="room room-med"><b>ENFERMARIA</b><span>Monitoramento</span></div>
+        <div class="room room-comms"><b>COMUNICAÇÕES</b><span>Antena orbital</span></div>
+        <div class="room room-security"><b>SEGURANÇA</b><span>Câmeras</span></div>
+        <div class="room room-storage"><b>ARMAZENAMENTO</b><span>Carga e suprimentos</span></div>
+        <div class="corridor corridor-a"></div><div class="corridor corridor-b"></div><div class="corridor corridor-c"></div>
+        <svg class="pipes" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M120 205 H320 V150 H470 V245 H650 V170 H850 M320 150 V70 H500 M470 245 V420 H670 V500 H850" />
+          <path d="M120 420 H270 V500 H470 V420 H650" class="pipe-secondary"/>
+          <circle cx="320" cy="150" r="9"/><circle cx="470" cy="245" r="9"/><circle cx="670" cy="500" r="9"/>
+        </svg>
+        <div id="player-layer" class="player-layer"></div>
+      </div>
+      <div class="map-legend"><span><i class="dot dot-mint"></i> Você</span><span><i class="dot dot-purple"></i> Tripulantes</span><span><i class="pipe-key"></i> Tubulações</span></div>
+    </div>
+    <aside class="game-side">
+      <section class="side-card"><p class="eyebrow">SUA MISSÃO</p><h2 id="mission-title">Explore a estação</h2><p id="mission-text">Fique atento aos movimentos da tripulação. Há algo estranho a bordo...</p></section>
+      <section class="side-card"><p class="eyebrow">TRIPULAÇÃO</p><ul id="crew-list" class="crew-list"></ul></section>
+      <section class="side-card controls-card"><p class="eyebrow">CONTROLES</p><p><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou setas para mover</p><div class="touch-pad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div><p class="tiny">O movimento é sincronizado com todos os jogadores.</p></section>
+      <button id="back-lobby" class="btn ghost">Voltar ao lobby</button>
+    </aside>
+  </section>
+  <p id="game-status" class="game-status" role="status">Conectando à partida...</p>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<script src="{{ url_for('static', filename='js/avatar.js') }}"></script>
+<script src="{{ url_for('static', filename='js/game.js') }}"></script>
+{% endblock %}
