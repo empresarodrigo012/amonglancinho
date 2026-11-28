@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Sala {{ code }} – LANCHINHO{% endblock %}
+{% block content %}
+<main class="lobby">
+  <header class="lobby-head">
+    <a class="logo small" href="/" aria-label="LANCHINHO, voltar ao menu">LANCHINHO</a>
+    <span id="conn" class="conn" data-ok="0" role="status">Conectando…</span>
+  </header>
+
+  <section id="error-box" class="panel notice" hidden>
+    <p id="error-text"></p>
+    <a class="btn primary" href="/">Voltar ao menu</a>
+  </section>
+
+  <div id="lobby-main">
+    <section class="panel code-card">
+      <p>Código da sala</p>
+      <strong id="room-code" class="code">{{ code }}</strong>
+      <div class="actions">
+        <button id="copy-code" class="btn small">Copiar código</button>
+        <button id="copy-link" class="btn small">Copiar link</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="crew-title">
+      <h2 id="crew-title" class="crew-title">Tripulação <span id="count" class="count"></span></h2>
+      <ul id="players" class="players"></ul>
+    </section>
+
+    <p id="lobby-hint" class="hint">Reúna pelo menos 2 jogadores. O anfitrião pode iniciar a partida.</p>
+    <p id="lobby-error" class="msg" role="status"></p>
+    <div class="actions">
+      <button id="start-game" class="btn primary" hidden>Iniciar partida</button>
+      <button id="edit" class="btn">Personalizar</button>
+      <button id="leave" class="btn ghost">Sair da sala</button>
+    </div>
+  </div>
+</main>
+
+<section id="name-gate" class="overlay" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+  <form id="gate-form" class="panel gate">
+    <h2 id="gate-title">Como devemos te chamar?</h2>
+    <div class="field"><label for="gate-name">Seu apelido</label><input id="gate-name" maxlength="14" autocomplete="nickname"></div>
+    <button class="btn primary" type="submit">Entrar na sala</button>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<script src="{{ url_for('static', filename='js/lobby.js') }}"></script>
+{% endblock %}
