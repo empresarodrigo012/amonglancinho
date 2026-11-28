@@ -1,0 +1,18 @@
+{# Estúdio de personagem: compartilhado pelo menu e pelo lobby (preenchido por studio.js). #}
+<section id="studio" class="overlay" role="dialog" aria-modal="true" aria-labelledby="studio-name" hidden>
+  <div class="studio-card">
+    <div class="studio-stage">
+      <div id="studio-preview" class="studio-art"></div>
+      <h2 id="studio-name"></h2>
+      <p id="studio-role"></p>
+    </div>
+    <div class="studio-panel">
+      <div id="studio-tabs" class="tabs" role="tablist" aria-label="Categorias"></div>
+      <div id="studio-body" class="studio-body"></div>
+      <div class="studio-foot">
+        <button type="button" class="btn ghost" data-act="close">Cancelar</button>
+        <button type="button" class="btn primary" data-act="save">Salvar personagem</button>
+      </div>
+    </div>
+  </div>
+</section>
