@@ -1,0 +1,302 @@
+{
+  "maxPlayers": 10,
+  "skins": [
+    "#ffdfc4",
+    "#f0c08f",
+    "#d9a066",
+    "#b9794a",
+    "#8d5524",
+    "#5c3a21"
+  ],
+  "hairColors": [
+    "#1d1d2b",
+    "#2b1a12",
+    "#5b3a1e",
+    "#c0662d",
+    "#e0b44c",
+    "#d9d9e8",
+    "#7c5cff",
+    "#ff5c7a",
+    "#2de2c5"
+  ],
+  "palette": [
+    "#2de2c5",
+    "#7c5cff",
+    "#ff5c7a",
+    "#ffb02e",
+    "#3d8bff",
+    "#e8ecff",
+    "#2b2f55",
+    "#1d1d2b",
+    "#6ee06e"
+  ],
+  "hairs": [
+    {
+      "id": "curto",
+      "nome": "Curto"
+    },
+    {
+      "id": "liso",
+      "nome": "Liso"
+    },
+    {
+      "id": "longo",
+      "nome": "Longo"
+    },
+    {
+      "id": "ondulado",
+      "nome": "Ondulado"
+    },
+    {
+      "id": "cacheado",
+      "nome": "Cacheado"
+    },
+    {
+      "id": "crespo",
+      "nome": "Crespo"
+    },
+    {
+      "id": "coque",
+      "nome": "Coque"
+    },
+    {
+      "id": "chiquinhas",
+      "nome": "Maria-chiquinha"
+    },
+    {
+      "id": "moicano",
+      "nome": "Moicano"
+    }
+  ],
+  "outfits": [
+    {
+      "id": "camiseta",
+      "nome": "Camiseta"
+    },
+    {
+      "id": "social",
+      "nome": "Camisa social"
+    },
+    {
+      "id": "jaqueta",
+      "nome": "Jaqueta"
+    },
+    {
+      "id": "esporte",
+      "nome": "Uniforme esportivo"
+    },
+    {
+      "id": "casual",
+      "nome": "Moletom casual"
+    },
+    {
+      "id": "futurista",
+      "nome": "Traje futurista"
+    },
+    {
+      "id": "vestido",
+      "nome": "Vestido"
+    },
+    {
+      "id": "fut_alvinegro",
+      "nome": "Futebol alvinegro",
+      "fixed": true
+    },
+    {
+      "id": "fut_rubronegro",
+      "nome": "Futebol rubro-negro",
+      "fixed": true
+    },
+    {
+      "id": "fut_alviverde",
+      "nome": "Futebol alviverde",
+      "fixed": true
+    },
+    {
+      "id": "fut_tricolor",
+      "nome": "Futebol tricolor",
+      "fixed": true
+    },
+    {
+      "id": "fut_azul",
+      "nome": "Futebol azul e branco",
+      "fixed": true
+    }
+  ],
+  "accessories": [
+    {
+      "id": "nenhum",
+      "nome": "Nenhum"
+    },
+    {
+      "id": "bone",
+      "nome": "Boné"
+    },
+    {
+      "id": "chapeu",
+      "nome": "Chapéu"
+    },
+    {
+      "id": "oculos",
+      "nome": "Óculos"
+    },
+    {
+      "id": "visor",
+      "nome": "Visor futurista"
+    },
+    {
+      "id": "mochila",
+      "nome": "Mochila"
+    },
+    {
+      "id": "fones",
+      "nome": "Fones de ouvido"
+    },
+    {
+      "id": "antena",
+      "nome": "Antena"
+    },
+    {
+      "id": "coroa",
+      "nome": "Coroa estelar"
+    },
+    {
+      "id": "coracao",
+      "nome": "Coração da Fabrícia"
+    },
+    {
+      "id": "pincel",
+      "nome": "Pincel de artista"
+    },
+    {
+      "id": "bola",
+      "nome": "Bola flutuante"
+    },
+    {
+      "id": "chuteira",
+      "nome": "Chuteiras douradas"
+    }
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "nome": "Yude",
+      "titulo": "Navegação",
+      "app": {
+        "skin": "#f0c08f",
+        "hair": "liso",
+        "hairColor": "#1d1d2b",
+        "outfit": "futurista",
+        "c1": "#2de2c5",
+        "c2": "#7c5cff",
+        "acc": "visor",
+        "accColor": "#2de2c5"
+      }
+    },
+    {
+      "id": 1,
+      "nome": "Ariel",
+      "titulo": "Engenharia",
+      "app": {
+        "skin": "#8d5524",
+        "hair": "cacheado",
+        "hairColor": "#2b1a12",
+        "outfit": "fut_alvinegro",
+        "c1": "#f5f5fa",
+        "c2": "#171717",
+        "acc": "fones",
+        "accColor": "#e8ecff"
+      }
+    },
+    {
+      "id": 2,
+      "nome": "Eloísa",
+      "titulo": "Biologia",
+      "app": {
+        "skin": "#ffdfc4",
+        "hair": "longo",
+        "hairColor": "#c0662d",
+        "outfit": "vestido",
+        "c1": "#8b5cf6",
+        "c2": "#ffb02e",
+        "acc": "pincel",
+        "accColor": "#ffb02e"
+      }
+    },
+    {
+      "id": 3,
+      "nome": "Fabrícia",
+      "titulo": "Comunicações",
+      "app": {
+        "skin": "#b9794a",
+        "hair": "crespo",
+        "hairColor": "#1d1d2b",
+        "outfit": "casual",
+        "c1": "#ff75a8",
+        "c2": "#7c5cff",
+        "acc": "coracao",
+        "accColor": "#ff5c9a"
+      }
+    },
+    {
+      "id": 4,
+      "nome": "Isabela",
+      "titulo": "Pesquisa",
+      "app": {
+        "skin": "#d9a066",
+        "hair": "ondulado",
+        "hairColor": "#5b3a1e",
+        "outfit": "social",
+        "c1": "#f5f5fa",
+        "c2": "#d9a441",
+        "acc": "chuteira",
+        "accColor": "#d9a441"
+      }
+    },
+    {
+      "id": 5,
+      "nome": "Lucas",
+      "titulo": "Mecânica",
+      "app": {
+        "skin": "#ffdfc4",
+        "hair": "curto",
+        "hairColor": "#e0b44c",
+        "outfit": "fut_alvinegro",
+        "c1": "#f5f5fa",
+        "c2": "#171717",
+        "acc": "coracao",
+        "accColor": "#ff5c9a"
+      }
+    },
+    {
+      "id": 6,
+      "nome": "Henrique",
+      "titulo": "Segurança",
+      "app": {
+        "skin": "#5c3a21",
+        "hair": "moicano",
+        "hairColor": "#1d1d2b",
+        "outfit": "esporte",
+        "c1": "#13a66b",
+        "c2": "#f5f5fa",
+        "acc": "bola",
+        "accColor": "#ffb02e"
+      }
+    },
+    {
+      "id": 7,
+      "nome": "Rodrigo",
+      "titulo": "Cozinha de bordo",
+      "app": {
+        "skin": "#d9a066",
+        "hair": "coque",
+        "hairColor": "#1d1d2b",
+        "outfit": "fut_rubronegro",
+        "c1": "#d6283b",
+        "c2": "#14141c",
+        "acc": "bone",
+        "accColor": "#d6283b"
+      }
+    }
+  ]
+}
