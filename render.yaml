@@ -1,0 +1,15 @@
+# Blueprint do Render: cria o serviço web automaticamente a partir do repositório.
+services:
+  - type: web
+    name: lanchinho
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    # 1 worker (as salas ficam na memória) + threads para atender vários jogadores.
+    startCommand: gunicorn --workers 1 --threads 100 app:app
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: SECRET_KEY
+        generateValue: true
