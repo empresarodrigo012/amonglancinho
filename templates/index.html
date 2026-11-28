@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+<main class="shell">
+  <section class="stage" aria-label="Protagonistas">
+    <div id="stage-art" class="stage-art"></div>
+    <p id="stage-name" class="stage-name" aria-live="off"></p>
+  </section>
+
+  <div class="panel">
+    <header class="brand">
+      <h1 class="logo">LANCHINHO</h1>
+      <p class="tagline">Mistérios no espaço</p>
+    </header>
+
+    <section id="screen-menu" class="screen">
+      <div class="field">
+        <label for="nick">Seu apelido</label>
+        <input id="nick" maxlength="14" autocomplete="nickname" placeholder="Como os outros vão te ver">
+      </div>
+      <p id="menu-msg" class="msg" role="status"></p>
+      <nav class="menu" aria-label="Menu principal">
+        <button class="btn primary big" data-go="quick">Jogar</button>
+        <button class="btn" data-go="create">Criar sala</button>
+        <button class="btn" data-go="join">Entrar em sala</button>
+        <button class="btn" data-go="customize">Personalizar personagem</button>
+        <button class="btn" data-go="cast">Selecionar protagonista</button>
+        <button class="btn" data-go="settings">Configurações</button>
+        <button class="btn" data-go="credits">Créditos</button>
+      </nav>
+    </section>
+
+    <section id="screen-create" class="screen" hidden>
+      <h2 tabindex="-1">Criar sala</h2>
+      <p>Você será o anfitrião e receberá um código de 5 caracteres para chamar até {{ max_players - 1 }} amigos.</p>
+      <label class="check"><input type="checkbox" id="opt-public"> Deixar a sala aparecer em “Jogar”</label>
+      <div class="actions">
+        <button class="btn primary" data-go="create-now">Criar sala</button>
+        <button class="btn ghost" data-go="menu">Voltar</button>
+      </div>
+    </section>
+
+    <section id="screen-join" class="screen" hidden>
+      <h2 tabindex="-1">Entrar em sala</h2>
+      <form id="join-form" class="field">
+        <label for="code">Código da sala</label>
+        <input id="code" class="code-input" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCDE">
+        <p id="join-msg" class="msg" role="status"></p>
+        <div class="actions">
+          <button class="btn primary" type="submit">Entrar</button>
+          <button class="btn ghost" type="button" data-go="menu">Voltar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="screen-settings" class="screen" hidden>
+      <h2 tabindex="-1">Configurações</h2>
+      <label class="check"><input type="checkbox" id="opt-reduce"> Reduzir animações</label>
+      <p class="hint">As preferências ficam salvas neste aparelho.</p>
+      <div class="actions"><button class="btn ghost" data-go="menu">Voltar</button></div>
+    </section>
+
+    <section id="screen-credits" class="screen" hidden>
+      <h2 tabindex="-1">Créditos</h2>
+      <p>LANCHINHO – Mistérios no espaço. Personagens, visual e mapas originais.</p>
+      <p>Os uniformes de futebol usam apenas combinações de cores, sem escudos, patrocinadores ou marcas.</p>
+      <p class="hint">Feito com Flask, Socket.IO, HTML, CSS e JavaScript.</p>
+      <div class="actions"><button class="btn ghost" data-go="menu">Voltar</button></div>
+    </section>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/menu.js') }}"></script>{% endblock %}
